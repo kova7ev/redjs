@@ -1,4 +1,4 @@
-package com.eccwid.redjs.transport;
+package com.ecwid.redjs.transport;
 
 public abstract class Transport {
 	private String mHost;

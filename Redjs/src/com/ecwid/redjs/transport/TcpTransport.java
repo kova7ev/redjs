@@ -1,4 +1,4 @@
-package com.eccwid.redjs.transport;
+package com.ecwid.redjs.transport;
 
 import java.io.BufferedWriter;
 import java.io.IOException;

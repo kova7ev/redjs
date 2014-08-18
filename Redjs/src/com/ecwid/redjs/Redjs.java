@@ -1,7 +1,7 @@
 package com.ecwid.redjs;
 
-import com.eccwid.redjs.transport.TcpTransport;
 import com.ecwid.redjs.map.RedjsMaps;
+import com.ecwid.redjs.transport.TcpTransport;
 
 public class Redjs {
 	private static TcpTransport mTransport;
